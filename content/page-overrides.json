@@ -41,7 +41,7 @@
   },
   "project.videos.videoCards.0.title": {
     "kind": "text",
-    "value": "Engagement "
+    "value": "Coffee Ceremony "
   },
   "project.videos.videoCards.0.href": {
     "kind": "uri",
@@ -49,7 +49,7 @@
   },
   "project.videos.videoCards.1.title": {
     "kind": "text",
-    "value": "Engagement Reel"
+    "value": "Engagement Reel For Social's"
   },
   "home.intro.lead": {
     "kind": "multiline",
@@ -98,5 +98,17 @@
   "contact.intro": {
     "kind": "multiline",
     "value": "Tell us about your event and we will capture an a cinematic version of it from small intimate engagements to big weddings with 2000+ guests. "
+  },
+  "project.videos.videoCards.1.href": {
+    "kind": "uri",
+    "value": "https://youtu.be/0jBSAGn-Q98"
+  },
+  "project.videos.seo.title": {
+    "kind": "seo",
+    "value": "Videos — Khalid Production"
+  },
+  "project.videos.seo.description": {
+    "kind": "seo",
+    "value": ""
   }
 }

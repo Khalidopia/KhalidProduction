@@ -887,5 +887,11 @@
     "assetId": "asset-5fa49f84-5852-4a75-b308-4cc377ece05a",
     "alt": "",
     "position": "50% 50%"
+  },
+  "project:videos:gallery:video-48163879-78b1-4e4d-9f16-ac8d3dfe2e4d": {
+    "id": "project:videos:gallery:video-48163879-78b1-4e4d-9f16-ac8d3dfe2e4d",
+    "assetId": "asset-3e220c8c-5393-47d7-b213-9b5cb16d9678",
+    "alt": "",
+    "position": "50% 50%"
   }
 }
