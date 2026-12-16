@@ -110,5 +110,13 @@
   "project.videos.seo.description": {
     "kind": "seo",
     "value": ""
+  },
+  "project.portraits.seo.title": {
+    "kind": "seo",
+    "value": "Portraits — Khalid Production"
+  },
+  "project.events.seo.title": {
+    "kind": "seo",
+    "value": "Events — Khalid Production"
   }
 }

@@ -893,5 +893,71 @@
     "assetId": "asset-3e220c8c-5393-47d7-b213-9b5cb16d9678",
     "alt": "",
     "position": "50% 50%"
+  },
+  "project:weddings:gallery:weddings-g026": {
+    "id": "project:weddings:gallery:weddings-g026",
+    "assetId": "asset-727e9960-4cda-4922-aaac-7341d2293136",
+    "alt": "",
+    "position": "50% 33%"
+  },
+  "project:weddings:gallery:weddings-g027": {
+    "id": "project:weddings:gallery:weddings-g027",
+    "assetId": "asset-0883d927-9b35-4332-a741-1a5438301abe",
+    "alt": "",
+    "position": "48% 28%"
+  },
+  "project:weddings:gallery:weddings-g028": {
+    "id": "project:weddings:gallery:weddings-g028",
+    "assetId": "asset-3a7245d6-9874-44a4-8834-4b37fb1e818f",
+    "alt": "",
+    "position": "52% 28%"
+  },
+  "project:weddings:gallery:weddings-g029": {
+    "id": "project:weddings:gallery:weddings-g029",
+    "assetId": "asset-4447aed6-132e-4512-b1ed-a9c96066d350",
+    "alt": "",
+    "position": "50% 50%"
+  },
+  "project:weddings:gallery:weddings-g030": {
+    "id": "project:weddings:gallery:weddings-g030",
+    "assetId": "asset-7708eb63-f48e-4bb8-b848-7f78b1bd61c0",
+    "alt": "",
+    "position": "50% 50%"
+  },
+  "project:weddings:gallery:weddings-g031": {
+    "id": "project:weddings:gallery:weddings-g031",
+    "assetId": "asset-99042e8b-1e04-4577-969d-ce6b2df9de2d",
+    "alt": "",
+    "position": "50% 50%"
+  },
+  "project:portraits:gallery:portraits-g026": {
+    "id": "project:portraits:gallery:portraits-g026",
+    "assetId": "asset-bae22f1c-ac5b-426b-a6fe-715432aee0c2",
+    "alt": "",
+    "position": "50% 50%"
+  },
+  "project:portraits:gallery:portraits-g027": {
+    "id": "project:portraits:gallery:portraits-g027",
+    "assetId": "asset-a6449935-8479-4602-b498-f206115a16dd",
+    "alt": "",
+    "position": "50% 50%"
+  },
+  "project:portraits:gallery:portraits-g028": {
+    "id": "project:portraits:gallery:portraits-g028",
+    "assetId": "asset-e86cfb9a-e059-47f9-a785-82f51648b5d1",
+    "alt": "",
+    "position": "50% 50%"
+  },
+  "project:portraits:gallery:portraits-g029": {
+    "id": "project:portraits:gallery:portraits-g029",
+    "assetId": "asset-1201e5a6-3ae0-4f2a-b5c8-eae62613eccc",
+    "alt": "",
+    "position": "50% 50%"
+  },
+  "project:portraits:gallery:portraits-g030": {
+    "id": "project:portraits:gallery:portraits-g030",
+    "assetId": "asset-97f1593e-fe82-4bdb-b408-0545bbc63214",
+    "alt": "",
+    "position": "50% 50%"
   }
 }
