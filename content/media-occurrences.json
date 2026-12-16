@@ -863,5 +863,29 @@
     "assetId": "asset-1100c699-0f57-4fc5-aa60-d7db79ed8c00",
     "alt": "",
     "position": "37% 38%"
+  },
+  "project:weddings:gallery:weddings-g022": {
+    "id": "project:weddings:gallery:weddings-g022",
+    "assetId": "asset-958f2505-1075-434b-bfdd-5241905219cd",
+    "alt": "",
+    "position": "50% 50%"
+  },
+  "project:weddings:gallery:weddings-g023": {
+    "id": "project:weddings:gallery:weddings-g023",
+    "assetId": "asset-bf7c2f7e-980d-4b7e-9b27-f7d19be31cf2",
+    "alt": "",
+    "position": "50% 50%"
+  },
+  "project:weddings:gallery:weddings-g024": {
+    "id": "project:weddings:gallery:weddings-g024",
+    "assetId": "asset-fcbffb4b-8e79-4ce7-bb9d-c0db049c5cfa",
+    "alt": "",
+    "position": "50% 50%"
+  },
+  "project:weddings:gallery:weddings-g025": {
+    "id": "project:weddings:gallery:weddings-g025",
+    "assetId": "asset-5fa49f84-5852-4a75-b308-4cc377ece05a",
+    "alt": "",
+    "position": "50% 50%"
   }
 }
