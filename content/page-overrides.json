@@ -78,5 +78,25 @@
   "project.videos.videoCards.2.href": {
     "kind": "uri",
     "value": "https://youtu.be/Oq7Uvb-2j40"
+  },
+  "contact.seo.description": {
+    "kind": "seo",
+    "value": "Tell me the date and the light."
+  },
+  "contact.email.label": {
+    "kind": "text",
+    "value": "Contact@khalidopia.com"
+  },
+  "contact.email.href": {
+    "kind": "uri",
+    "value": ""
+  },
+  "contact.location": {
+    "kind": "text",
+    "value": "Seattle, Wa"
+  },
+  "contact.intro": {
+    "kind": "multiline",
+    "value": "Tell us about your event and we will capture an a cinematic version of it from small intimate engagements to big weddings with 2000+ guests. "
   }
 }
