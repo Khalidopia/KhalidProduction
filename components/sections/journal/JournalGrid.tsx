@@ -7,6 +7,8 @@ interface JournalGridProps {
 }
 
 export function JournalGrid({ posts }: JournalGridProps) {
+  if (posts.length === 0) return null;
+
   return (
     <section className="journal-index">
       <Reveal>
